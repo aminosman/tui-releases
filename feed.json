@@ -1,5 +1,14 @@
 [
   {
+    "build" : "20261116.1212",
+    "channel" : "tui",
+    "date" : "Mon, 16 Nov 2026 12:13:11 -0500",
+    "length" : 14648079,
+    "marketing" : "0.2",
+    "signature" : "E0WFyTe56fsu5MPsq9guWu2oFB4jBg+wH972DdK84cGgqqqCrjHAdH6\/zb9+MYOsK+uW96cZKts\/7Z8s+HVcCw==",
+    "url" : "https:\/\/github.com\/aminosman\/tui-releases\/releases\/download\/tui-v0.2-20261116.1212\/Tui-0.2-20261116.1212.zip"
+  },
+  {
     "build" : "0.0.67",
     "channel" : "roost",
     "date" : "Thu, 12 Nov 2026 13:24:57 -0500",

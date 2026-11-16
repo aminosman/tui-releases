@@ -3,6 +3,15 @@
     <channel>
         <title>Tui</title>
         <item>
+            <title>Tui 0.2</title>
+            <pubDate>Mon, 16 Nov 2026 12:13:11 -0500</pubDate>
+            <sparkle:channel>tui</sparkle:channel>
+            <sparkle:version>20261116.1212</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/aminosman/tui-releases/releases/download/tui-v0.2-20261116.1212/Tui-0.2-20261116.1212.zip" length="14648079" type="application/octet-stream" sparkle:edSignature="E0WFyTe56fsu5MPsq9guWu2oFB4jBg+wH972DdK84cGgqqqCrjHAdH6/zb9+MYOsK+uW96cZKts/7Z8s+HVcCw=="/>
+        </item>
+        <item>
             <title>Roost 0.0.67</title>
             <pubDate>Thu, 12 Nov 2026 13:24:57 -0500</pubDate>
             <sparkle:channel>roost</sparkle:channel>
