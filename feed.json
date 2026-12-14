@@ -1,5 +1,23 @@
 [
   {
+    "build" : "0.0.68",
+    "channel" : "roost-x64",
+    "date" : "Mon, 14 Dec 2026 12:13:44 -0500",
+    "length" : 187640779,
+    "marketing" : "0.0.68",
+    "signature" : "rntYwjeXzoNZkFSszEVg8qnwQcsueBpRKRPTxxNYeEg\/PlBUY3ElDOdgbzyg7wgOpeNu4oQN+ZheAduB7TerCw==",
+    "url" : "https:\/\/github.com\/aminosman\/t3code\/releases\/download\/roost-v0.0.68\/Roost-0.0.68-x64.zip"
+  },
+  {
+    "build" : "0.0.68",
+    "channel" : "roost",
+    "date" : "Mon, 14 Dec 2026 12:13:43 -0500",
+    "length" : 178592373,
+    "marketing" : "0.0.68",
+    "signature" : "Y4ygomFdvHgKH16BTBvXYRedd4mrEphq1GjToGblyCRmuB4X2O3xZ9z80M\/V42VpwWD6ikYZVeCIXqbZhn25AA==",
+    "url" : "https:\/\/github.com\/aminosman\/t3code\/releases\/download\/roost-v0.0.68\/Roost-0.0.68-arm64.zip"
+  },
+  {
     "build" : "20261116.1212",
     "channel" : "tui",
     "date" : "Mon, 16 Nov 2026 12:13:11 -0500",

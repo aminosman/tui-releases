@@ -3,6 +3,24 @@
     <channel>
         <title>Tui</title>
         <item>
+            <title>Roost 0.0.68</title>
+            <pubDate>Mon, 14 Dec 2026 12:13:44 -0500</pubDate>
+            <sparkle:channel>roost-x64</sparkle:channel>
+            <sparkle:version>0.0.68</sparkle:version>
+            <sparkle:shortVersionString>0.0.68</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/aminosman/t3code/releases/download/roost-v0.0.68/Roost-0.0.68-x64.zip" length="187640779" type="application/octet-stream" sparkle:edSignature="rntYwjeXzoNZkFSszEVg8qnwQcsueBpRKRPTxxNYeEg/PlBUY3ElDOdgbzyg7wgOpeNu4oQN+ZheAduB7TerCw=="/>
+        </item>
+        <item>
+            <title>Roost 0.0.68</title>
+            <pubDate>Mon, 14 Dec 2026 12:13:43 -0500</pubDate>
+            <sparkle:channel>roost</sparkle:channel>
+            <sparkle:version>0.0.68</sparkle:version>
+            <sparkle:shortVersionString>0.0.68</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/aminosman/t3code/releases/download/roost-v0.0.68/Roost-0.0.68-arm64.zip" length="178592373" type="application/octet-stream" sparkle:edSignature="Y4ygomFdvHgKH16BTBvXYRedd4mrEphq1GjToGblyCRmuB4X2O3xZ9z80M/V42VpwWD6ikYZVeCIXqbZhn25AA=="/>
+        </item>
+        <item>
             <title>Tui 0.2</title>
             <pubDate>Mon, 16 Nov 2026 12:13:11 -0500</pubDate>
             <sparkle:channel>tui</sparkle:channel>
